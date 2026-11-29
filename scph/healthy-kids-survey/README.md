@@ -2,10 +2,12 @@
 
 This folder contains the public-facing source for the SCPH Healthy Kids Colorado Survey draft preview.
 
-- [Open the Public Health demo hub](https://h-hedman.github.io/scph/)
+- [Open the Public Health dashboard hub](https://h-hedman.github.io/scph/)
 - [Open the Healthy Kids Colorado Survey preview](https://h-hedman.github.io/scph/hkcs/)
 - [HKCS preview HTML](preview/index.html)
 - [Demo hub HTML](preview/hub.html)
+
+The hub separates draft projects from published dashboards and links directly to the ten reports listed on the county data page as of November 28, 2026. Check those links when the county updates its page.
 
 The preview embeds the existing Connecting Youth annual Power BI dashboard as a design reference. It is not a new HKCS dashboard.
 
