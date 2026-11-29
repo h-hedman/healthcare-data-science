@@ -2,6 +2,16 @@
 
 Data products, surveillance pipelines, and public-facing reports developed in partnership with the Summit County Public Health Agency (Summit County, CO). This repository supports community transparency and local decision-making across a range of health outcomes domains.
 
+## Projects
+
+| Project | Description |
+|---|---|
+| [Healthy Kids Colorado Survey](healthy-kids-survey/) | Draft preview, source HTML, and project notes. [Open the preview](https://h-hedman.github.io/scph/hkcs/). |
+| [Annual health outcomes](annual-health-outcomes/) | Annual public health dashboard materials. |
+| [COVID-19](covid-19/) | COVID-19 project materials. |
+
+The [Public Health demo hub](https://h-hedman.github.io/scph/) provides one entry point for project previews. The site is hosted in the separate `h-hedman/h-hedman.github.io` repository; edits here do not publish automatically.
+
 ## Public Dashboards
 
 | Dashboard | Description |
