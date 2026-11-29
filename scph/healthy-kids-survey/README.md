@@ -15,7 +15,7 @@ The preview embeds the existing Connecting Youth annual Power BI dashboard as a 
 
 ## Project updates
 
-Keep updates brief, dated, neutral, and factual. Record meaningful milestones only. Do not include personal callouts, stakeholder assessments, meeting transcripts, confidential information, or unapproved results. Verify statements and dates against source records before publishing. Aggregate or de-identified data still requires appropriate approval for release. The workbook remains the source for detailed decisions.
+Keep updates brief, neutral, and factual. Group meaningful milestones by month; use sub-bullets for small site changes. Do not include personal callouts, stakeholder assessments, meeting transcripts, confidential information, or unapproved results. Verify statements and dates against source records before publishing. Aggregate or de-identified data still requires appropriate approval for release. The workbook remains the source for detailed decisions.
 
 ## Publishing
 
