@@ -10,7 +10,7 @@ This folder contains the public-facing source for the SCPH Healthy Kids Colorado
 - [Dashboard hub source](../dashboard-hub/)
 - [Draft projects](https://h-hedman.github.io/scph/drafts/)
 
-The hub links to the Drafts list and the county's published annual public health data page. Individual published dashboard links are maintained on the county page.
+The hub links to the Drafts and Published pages. Published includes the county's annual dashboard page and its data update status tracker.
 
 The preview embeds the existing Connecting Youth annual Power BI dashboard as a design reference. It is not a new HKCS dashboard.
 
