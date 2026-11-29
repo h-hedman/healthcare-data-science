@@ -7,9 +7,10 @@ This folder contains the public-facing source for the SCPH Healthy Kids Colorado
 - [Project updates](https://h-hedman.github.io/scph/hkcs/updates/)
 - [HKCS preview HTML](preview/index.html)
 - [Project updates HTML](preview/updates/index.html)
-- [Demo hub HTML](preview/hub.html)
+- [Dashboard hub source](../dashboard-hub/)
+- [Draft projects](https://h-hedman.github.io/scph/drafts/)
 
-The hub offers two prominent choices: the Healthy Kids Survey draft preview and the county's published annual public health data page. Individual published dashboard links are maintained on the county page.
+The hub links to the Drafts list and the county's published annual public health data page. Individual published dashboard links are maintained on the county page.
 
 The preview embeds the existing Connecting Youth annual Power BI dashboard as a design reference. It is not a new HKCS dashboard.
 
@@ -19,7 +20,7 @@ Keep updates brief, neutral, and factual. Group meaningful milestones by month; 
 
 ## Publishing
 
-Edit the HTML files in this folder, then update the matching files in the GitHub Pages repository `h-hedman/h-hedman.github.io`: `preview/hub.html` maps to `scph/index.html`, and `preview/index.html` maps to `scph/hkcs/index.html`, and `preview/updates/index.html` maps to `scph/hkcs/updates/index.html`. Changes in this repository do not deploy automatically. The local SCPH workspace also contains working copies; keep them in sync when making changes.
+The authoritative public sources are in `scph/dashboard-hub/` for the hub and Drafts list, and `scph/healthy-kids-survey/preview/` for the Healthy Kids pages. See the [hub README](../dashboard-hub/README.md) for the exact source-to-site mapping and publishing steps. The former `preview/hub.html` points to the live hub and is not an editable source. Changes in this repository do not deploy automatically; update the mapped files in `h-hedman.github.io` and verify the deployment.
 
 ## Data and working documents
 

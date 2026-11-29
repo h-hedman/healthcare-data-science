@@ -6,11 +6,12 @@ Data products, surveillance pipelines, and public-facing reports developed in pa
 
 | Project | Description |
 |---|---|
+| [Dashboard hub source](dashboard-hub/) | Hub, Drafts list, and publishing guide. [Open the hub](https://h-hedman.github.io/scph/). |
 | [Healthy Kids Colorado Survey](healthy-kids-survey/) | Draft preview, source HTML, and project notes. [Open the preview](https://h-hedman.github.io/scph/hkcs/). |
 | [Annual health outcomes](annual-health-outcomes/) | Annual public health dashboard materials. |
 | [COVID-19](covid-19/) | COVID-19 project materials. |
 
-The [Public Health demo hub](https://h-hedman.github.io/scph/) provides one entry point for project previews. The site is hosted in the separate `h-hedman/h-hedman.github.io` repository; edits here do not publish automatically.
+The [Public Health demo hub](https://h-hedman.github.io/scph/) provides one entry point for draft projects and published dashboards. Website source is maintained in this `scph/` folder; the existing `h-hedman/h-hedman.github.io` repository serves the published copy. See the [hub README](dashboard-hub/README.md) for the mapping; edits here do not publish automatically.
 
 ## Public Dashboards
 
