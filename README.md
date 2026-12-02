@@ -1,70 +1,36 @@
-# healthcare-data-science
+# Healthcare Data Science
 
-This repository contains a curated set of applied healthcare data science projects spanning clinical analytics, public health modeling, and various AI/ML techniques.
-Each subfolder is a **standalone project** with its own README and documentation.
-Collectively, these projects demonstrate experience working with real-world healthcare data constraints, decision-support pipelines, and analytical methods used in industry and research settings.
+Applied data science, machine learning, and decision tools for complex health and population data. This portfolio brings together longitudinal research, simulation, surveillance analytics, and operational systems.
 
----
+## Featured work
 
-## Project Index
+| Project | Problem and approach | Methods and outputs |
+| --- | --- | --- |
+| [Doctoral research: spatial and longitudinal risk](doctoral-research/) | Investigated resistance patterns across human, animal, and environmental systems in rural Ecuador. | Mixed-effects and spatial analysis; first-author peer-reviewed studies and illustrative R code. |
+| [Healthify: interactive analytics](healthify-flu-app/) | Built an interactive site for exploring influenza hospitalization data. | R, Shiny, visualization, forecasting and simulation. [Open the site](https://h-hedman.github.io/healthcare-data-science/healthify-flu-app/). |
+| [FluSurv-NET: longitudinal surveillance](surveillance-analytics/fluserv-net-surveillance/) | Analyzed 16 influenza seasons across pre-pandemic, pandemic, and recovery periods. | Python, regression, seasonal decomposition, forecasting and anomaly detection. [Preprint](https://www.medrxiv.org/content/10.64898/2026.03.15.26348430v1). |
+| [Emergency response: reporting and triage](cdc-response/) | Translate surveillance data into reports and consistent intake decisions under field constraints. | R, Shiny, Python, rule-based decision support and synthetic demonstrations. |
 
-### Core Projects
-- **[Healthify Flu App](healthify-flu-app/)**
-  Influenza analysis site and five Shiny applications hosted on Posit Connect Cloud. [Open the live site](https://h-hedman.github.io/healthcare-data-science/healthify-flu-app/).
+## More projects
 
-- **[Summit County Public Health](scph/)**
-  Public health analytics, surveillance documentation, and links to community-facing products.
+- [Research modeling](research-modeling/): reinforcement learning, classification, simulated longitudinal intervention analysis, and logistic regression.
+- [Summit County Public Health](scph/): public-facing dashboards and local surveillance products.
 
-- **`organic-amr-rl/`**
-  Reinforcement learning–based simulation framework for exploring antimicrobial resistance dynamics under organic compound exposure, generating experimental results, figures, and tables for a microbiology methods study.
+## Repository guide
 
-- **`fluserv-net-surveillance/`**
-  Longitudinal analysis of 16 seasons of FluSurv-NET influenza hospitalization data characterizing post-pandemic recovery dynamics through descriptive epidemiology, phase-level regression, STL decomposition, Prophet time-series forecasting, and Isolation Forest anomaly detection. Developed in support of a peer-reviewed manuscript submission.
+| Folder | Contents |
+| --- | --- |
+| [doctoral-research/](doctoral-research/) | Published One Health research and illustrative analysis scripts |
+| [cdc-response/](cdc-response/) | Emergency response reporting and triage demonstrations |
+| [surveillance-analytics/](surveillance-analytics/) | Longitudinal influenza surveillance analysis |
+| [research-modeling/](research-modeling/) | Applied ML, simulation and statistical modeling projects |
+| [healthify-flu-app/](healthify-flu-app/) | Static Healthify site and source for five Shiny apps |
+| [scph/](scph/) | Summit County public health projects |
 
-- **`glp1-nlp-demo/`**
-  End-to-end NLP pipeline for abstracting structured labels from unstructured clinical notes, demonstrated using synthetic GLP-1 medication data.
+Projects document their data sources, methods, and limitations individually. Synthetic demonstrations are identified as such; published research findings are linked to their original studies. Project code and data availability vary.
 
-- **`rf_asthma_lab/`**
-  Machine learning analysis of asthma risk and outcomes developed for an *MDPI Laboratories* submission, including feature engineering, model evaluation, and interpretability.
+## Working with the repository
 
-- **`amr/`**
-  Modeling antimicrobial resistance dynamics using simulated datasets, with emphasis on temporal trends, intervention pressure, and system-level behavior.
+Clone this repository and work from the relevant project folder. Consult each project README for inputs and dependencies. Healthify's static site is published from its existing `healthify-flu-app/` path; the interactive apps run separately on Posit Connect Cloud. See the [deployment guide](healthify-flu-app/deployment/README.md) for app maintenance.
 
-- **`epidemiological_quarantine_algorithm/`**
-  Quarantine triage and intake modeling system combining rule-based logic and machine learning, developed during emergency public health response work.
-
-- **`automated-epidemiological-report/`**
-  Automated generation of epidemiological surveillance reports and summary metrics for rapid situational awareness.
-
-- **`smoking-cessation-model-main/`**
-  Predictive modeling framework to identify individuals most likely to benefit from smoking cessation interventions using synthetic cohort data.
-
-- **`diabetes-intervention-main/`**
-  Scenario-based simulation of a hypothetical diabetes intervention, including population impact and high-level cost modeling.
-
----
-
-### Exploratory Projects
-
-- **`oral-cancer-spss-analysis/`**
-  Legacy statistical analysis of oral cancer trial data using SPSS, retained for completeness.
-
-- **`sql-cms-medicare/`**
-  Exploratory SQL analyses of CMS Medicare datasets focused on utilization and chronic condition prevalence.
-
----
-
-## Notes
-
-- All projects use **de-identified or synthetic data**
-- Individual READMEs provide methodological and technical detail
-
----
-
-## Repository organization and development
-
-Healthify and SCPH are maintained here as ordinary project folders, not nested Git repositories. Their original Git histories were imported on October 24, 2026. The former standalone repositories have been retired; make new changes here. Their imported history remains available in this repository.
-
-Clone `https://github.com/h-hedman/healthcare-data-science.git`, then work within the relevant project folder. Each project documents its own dependencies. For Healthify, run R commands from `healthify-flu-app/`; consult its [deployment guide](healthify-flu-app/deployment/README.md).
-
-GitHub Pages serves the static Healthify site from this repository's `main` branch root. Posit Connect Cloud continues to host the five Shiny apps separately. Existing project paths elsewhere in this repository are unchanged.
+Healthify and SCPH are ordinary project folders, not nested repositories. Their earlier histories were imported into this repository.

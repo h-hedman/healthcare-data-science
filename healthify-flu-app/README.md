@@ -1,70 +1,22 @@
-# **Healthify: Influenza Population Health Research Metrics Web App**
+# Healthify: Interactive Influenza Analytics
 
-## Overview
+A collection of interactive applications for exploring influenza hospitalization data and epidemiological scenarios. [Open the live site](https://h-hedman.github.io/healthcare-data-science/healthify-flu-app/).
 
-**Healthify** is a data-driven web application designed for **population health researchers** to explore and visualize trends in **seasonal influenza hospitalization**. The app integrates public data from the [CDC's FluSurv-NET](https://gis.cdc.gov/GRASP/Fluview/FluHospRates.html) and provides analytical tools to evaluate flu dynamics across space, time, and demographics.
+The project began as a Georgia Tech health informatics practicum pilot led by Hayden Hedman and was later extended for population health research.
 
-This project originated as a **pilot tool I led the development of** during a practicum for *CS-6440: Introduction to Health Informatics* at Georgia Tech. It has since been extended and refined to better serve public health professionals and epidemiological researchers.
+## Approach
 
-The platform combines **epidemiological, biostatistical, and machine learning methods** to offer insights on:
+Healthify combines data preparation, interactive visualization, and modeling. Five R Shiny apps cover geographic patterns, synthetic clinical-text exploration, epidemic simulation, social vulnerability scenarios, and vaccination scenarios. The static site also presents demographic and longitudinal summaries.
 
-- Geographic and demographic trends in flu hospitalization
-- Impact of social vulnerability on epidemic curves
-- Predictive modeling of disease burden
+## Data and outputs
 
----
+The project uses public [CDC FluSurv-NET data](https://gis.cdc.gov/GRASP/Fluview/FluHospRates.html) and illustrative inputs. The NLP example uses synthetic clinical notes. Simulation results depend on model assumptions and are not clinical forecasts.
 
-## Key Features
+GitHub Pages serves the static site; Posit Connect Cloud hosts the five interactive apps. The [deployment guide](deployment/README.md) records app destinations and publishing steps.
 
-### 🔹 Data Collection & Processing
+## Run locally
 
-- **Source:** [CDC FluSurv-NET](https://gis.cdc.gov/GRASP/Fluview/FluHospRates.html)
-- **Coverage:** ~30M individuals across 90 counties in 14 states (~9% of U.S. population)
-- **Workflow:**
-  - Data ingestion and preprocessing in **R**
-  - Stratified summaries by **age, race, time period**
-  - Integration of simulation-ready data formats
-
-### 🔹 Analytics & Modeling
-
-- **Descriptive Statistics:** Hospitalization incidence and demographic breakdowns
-- **Predictive Modeling:**
-  - Logistic regression models for high/low incidence classification
-  - Time series forecasting (ARIMA, SARIMA)
-  - Compartmental models (SIR, SEIR) for simulating outbreaks
-- **Geospatial Mapping:** County- and state-level flu burden visualizations
-
-### 🔹 End Users
-
-This tool is designed for researchers and organizations involved in **population-based health outcomes research**, including:
-
-- **Public health departments** (e.g., University of Michigan, Emory University)
-- **Government institutions** (e.g., CDC, NIH)
-- **NGOs and foundations** (e.g., Kaiser Permanente)
-- **Biopharma and biotech companies** (e.g., Merck, Pfizer, Eli Lilly)
-
-### 🔹 Data Visualization
-
-Due to free-tier hosting limitations, a hybrid deployment approach is used:
-
-- **R Shiny**: For interactive dashboards
-- **DataWrapper**: For fast, embeddable static charts
-
----
-
-## Getting Started
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/h-hedman/healthcare-data-science.git
-cd healthcare-data-science/healthify-flu-app
-```
-
-### 2. Run Locally
-
-Each interactive app has its own entry point under `apps/<app_name>/app.R`.
-Install the dependencies once, then run an app from the Healthify project folder:
+From this folder, install the required R packages and run an app:
 
 ```r
 install.packages(c("shiny", "ggplot2", "deSolve", "viridis", "reshape2",
@@ -75,24 +27,10 @@ source("scripts/project-library.R")
 shiny::runApp("apps/app_sir")
 ```
 
-The Geographic app accepts `final_processed_data/geographic_incidence_data.csv`.
-The NLP app accepts the synthetic example `final_processed_data/medical_notes_flu_symptom_nlp.txt`.
+Each app has an entry point in `apps/<app_name>/app.R`. The geographic app accepts `final_processed_data/geographic_incidence_data.csv`; the NLP app accepts `final_processed_data/medical_notes_flu_symptom_nlp.txt`.
 
-### 3. Publishing and migration
+Before publishing app changes, run `source("scripts/check-apps.R")` and follow the [deployment guide](deployment/README.md). A Git push updates the static site source but does not redeploy the Shiny apps.
 
-GitHub Pages serves the HTML portfolio; Posit Connect Cloud runs the five Shiny apps.
-A Git push updates the site source, but does not automatically redeploy the Shiny apps.
-See [deployment instructions](deployment/README.md) for the verified content IDs,
-local account setup, and publishing commands.
+## Use
 
-Run the local smoke checks before publishing:
-
-```r
-source("scripts/check-apps.R")
-```
-
----
-
-## License
-
-This repository is intended for educational and demonstrative purposes. All CDC data is publicly available. Please cite appropriately when using or extending this tool.
+This project is for educational and demonstration purposes. Cite CDC data and other sources appropriately when reusing the work.
