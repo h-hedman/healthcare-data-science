@@ -4,7 +4,7 @@ A classification study using simulated occupational exposure and respiratory sym
 
 ## Approach
 
-Generate a synthetic cohort using assumptions informed by [Vizcaya et al. (2011)](https://doi.org/10.1136/oem.2010.063271). Build exposure and interaction features, then compare decision trees, random forest, gradient boosting, and XGBoost using classification metrics, cross-validation, calibration, and threshold analysis.
+Generate a synthetic cohort using assumptions informed by [Vizcaya et al. (2011)](https://pubmed.ncbi.nlm.nih.gov/21558474/). Build exposure and interaction features, then compare decision trees, random forest, gradient boosting, and XGBoost using classification metrics, cross-validation, calibration, and threshold analysis.
 
 ## Data and outputs
 

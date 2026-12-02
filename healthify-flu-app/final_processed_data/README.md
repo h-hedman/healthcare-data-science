@@ -1,7 +1,7 @@
 ## Finalized Data for Healthify Web App  
 
 **Data sourced from original public data: FluSurv-NET FluView system (2009-2025).**  
-To review **data processing methods**, visit: [`cs-6440-practicum-healthify/data_processing`](cs-6440-practicum-healthify/data_processing).  
+To review **data processing methods**, visit: [data processing documentation](../data_processing/).
 
 The following table lists the datasets for each corresponding page of the Healthify web app.  
 
