@@ -1,0 +1,6 @@
+# Public release is an explicit allowlist, not the original project workspace.
+# Ignore everything at this project root except these reviewed text files.
+/*
+!/.gitignore
+!/README.md
+!/analysis.R
