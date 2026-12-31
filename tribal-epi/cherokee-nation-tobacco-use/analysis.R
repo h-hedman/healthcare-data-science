@@ -4,7 +4,7 @@
 
 # 1. CONFIGURATION -------------------------------------------------------------
 
-# TRUE: entirely fictional demonstration; no external files are read.
+# TRUE: synthetic demonstration; no external files are read.
 # FALSE: authorized local CSVs only. See the README before changing this.
 USE_SYNTHETIC_DATA <- TRUE
 RNGkind("Mersenne-Twister", "Inversion", "Rejection")
@@ -90,7 +90,7 @@ resolve_output_dir <- function() {
 }
 
 generate_synthetic_inputs <- function() {
-  # Independent fictional values, not sampled, calibrated, or derived from
+  # Independent synthetic values, not sampled, calibrated, or derived from
   # any real tribal records. Geography uses invented area labels.
   demographic_groups <- list(sex = c("Female", "Male"),
                              age_group = c("18-34", "35-64", "65+"),
@@ -117,7 +117,7 @@ generate_synthetic_inputs <- function() {
                       sample_size = sample(80:450, nrow(current_use), replace = TRUE),
                       mean_percentage = current_use$prevalance)
 
-  # Include fictional cessation-summary rows in the same legacy table format.
+  # Include synthetic cessation-summary rows in the same legacy table format.
   cessation <- data.frame(year = 2023, outcome_type = "smoking_cessation_behaviors_among_current_smokers",
                           tobacco_use = 1L, category = "Overall",
                           subcategory = c("are_you_seriously_thinking_about_quitting_yes",
@@ -129,7 +129,7 @@ generate_synthetic_inputs <- function() {
   adult$min_CI_95 <- round(pmax(0, adult$mean_percentage - margin), 1)
   adult$max_CI_95 <- round(pmin(100, adult$mean_percentage + margin), 1)
 
-  # Intervals are fictional placeholders, not survey-weighted estimates.
+  # Intervals are synthetic placeholders, not survey-weighted estimates.
   raw <- adult[c("outcome_type", "tobacco_use", "category", "subcategory")]
   raw$raw_string <- sprintf("%d (%.1f%%) (%.1f, %.1f)", adult$sample_size, adult$mean_percentage,
                             adult$min_CI_95, adult$max_CI_95)
@@ -156,7 +156,7 @@ generate_synthetic_inputs <- function() {
   state[["Indicator Rate Value Units"]] <- "Percent"
   state[["Indicator Count Value"]] <- sample(100:900, 3)
   state[["Indicator Count Value Units"]] <- "Count"
-  state[["Period of Measure"]] <- "2023 (fictional)"
+  state[["Period of Measure"]] <- "2023 (synthetic)"
   state[["Data Source"]] <- "Synthetic demonstration"
 
   youth <- expand.grid(year = c(2021, 2023), question = c("Example youth tobacco indicator A",
@@ -316,7 +316,7 @@ main <- function() {
   }
   plot_current_use(current_use, output_dir)
   writeLines(c(mode, "Descriptive reporting only; no weighting or new inference is performed.",
-               "Synthetic intervals, if generated, are fictional placeholders.", "Seed: 2023", "", capture.output(sessionInfo())),
+               "Synthetic intervals are illustrative placeholders, not survey-weighted estimates.", "Seed: 2023", "", capture.output(sessionInfo())),
              file.path(output_dir, "run_metadata.txt"))
   message(mode, "\nOutputs written to: ", normalizePath(output_dir, winslash = "/"))
   invisible(output_dir)
